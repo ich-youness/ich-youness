@@ -36,8 +36,8 @@ From **AI Agents & Chatbots** to **SaaS platforms** and **automation tools**, I 
 ---
 
 ## 🌍 Let’s Connect  
-💼 [LinkedIn]([https://www.linkedin.com/in/your-linkedin](https://www.linkedin.com/in/youness-ichen-68b899219/))  
-📧 **youness.ai.dev@gmail.com**  
+💼 [LinkedIn](https://www.linkedin.com/in/youness-ichen-68b899219/)  
+📧 **ichenyouness@gmail.com**
 
 ---
 
