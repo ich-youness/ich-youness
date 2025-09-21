@@ -35,10 +35,4 @@ From **AI Agents & Chatbots** to **SaaS platforms** and **automation tools**, I 
 
 ---
 
-## 🌍 Let’s Connect  
-💼 [LinkedIn](https://www.linkedin.com/in/youness-ichen-68b899219/)  
-📧 **ichenyouness@gmail.com**
-
----
-
 ⭐ *“I don’t just build models — I build AI products that solve problems.”*
